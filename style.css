@@ -1,0 +1,10 @@
+ul{
+    font-size: 32px;
+}
+
+li{
+    background-color: lightgoldenrodyellow;
+    margin:5px 0;
+    padding: 5px;
+    list-style-position: inside; 
+}
